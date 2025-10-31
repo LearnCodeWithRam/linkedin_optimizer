@@ -1,0 +1,59 @@
+# Core Django
+Django
+djangorestframework
+django-filter
+django-cors-headers
+
+# Authentication
+djangorestframework-simplejwt
+
+# API Documentation
+drf-spectacular
+
+# Database
+psycopg2-binary
+django-timescaledb
+
+# Task Queue
+celery
+django-celery-beat
+django-celery-results
+redis
+django-redis
+
+# Storage
+django-storages
+boto3
+
+# AI/ML
+openai
+transformers
+torch
+sentence-transformers
+qdrant-client
+
+# Testing
+pytest
+pytest-django
+pytest-cov
+factory-boy
+
+# Development
+django-debug-toolbar
+black
+flake8
+isort
+mypy
+
+# Production
+gunicorn
+uvicorn[standard]
+supervisor
+sentry-sdk
+
+# Utilities
+python-dotenv
+Pillow
+requests
+python-dateutil
+pytz
